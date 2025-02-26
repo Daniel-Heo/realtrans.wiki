@@ -176,8 +176,6 @@ The use of the source for the following purposes is prohibited.
 
 I am not liable for any direct, indirect, consequential, incidental, or special damages arising out of or in any way connected with the use/misuse or inability to use this software.
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/realtrans)
-
 ## Frequently Asked Questions
 
 1. What are the graphic card requirements?
@@ -397,8 +395,6 @@ ko2en : NHNDQ/nllb-finetuned-ko2en ct2 float16
 ## 부연 설명
 
 이 소프트웨어의 사용으로 발생하는 직접적, 간접적, 결과적, 우발적 또는 특별한 손해에 대해 책임을 지지 않습니다.
-
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/realtrans)
 
 ## 자주 묻는 질문
 
